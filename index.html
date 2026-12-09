@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <canvas id="canvas" width="300" height="300" aria-label="Snake game board">
+            Your browser does not support the canvas element.
+        </canvas>
+
+        <section class="info" aria-labelledby="game-title">
+            <h1 id="game-title">Snake Game</h1>
+            <p>Eat the food and don't bite your tail</p>
+
+            <div class="score-box">
+                Score
+                <b id="score">0</b>
+            </div>
+
+            <button id="start-button" type="button">Start Game</button>
+            <p id="status" class="status" aria-live="polite">Ready? Press Start to play.</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
